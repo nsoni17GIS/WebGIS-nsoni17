@@ -1,4 +1,4 @@
-## Classwork 02: HTML and CSS Shell
+## Classwork 02: HTML and CSS 
 
 ### Nikita Soni
 
@@ -6,7 +6,7 @@ I built a responsive Neighborhood Connection Finder that displays community spac
 
 I added a responsive sidebar, an OpenStreetMap, a data source link, a community image, and a floating Locate me button.
 
-The rule whose removal broke my map was `height: 100%` from `#map`. Without this rule, the map no longer filled the available map area and collapsed to only the height of its content.
+The rule whose removal broke my map was height-100% from #map. Without this rule, the map no longer filled the available map area and collapsed to only the height of its content.
 
 ### Reference
 
