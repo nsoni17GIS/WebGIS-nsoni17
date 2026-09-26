@@ -9,8 +9,8 @@ Course: GIS 598 WebGIS
 
 | Classwork | Labs | Project |
 |-----------|------|---------|
-| [CW01 Architecture Teardown](classwork/cw01) | [Lab01 ArcGIS Online](lab/lab01) | [Project](project) |
-| [CW02 URL Dissection](classwork/cw02) | [Lab02 SQL and Spatial Queries](lab/lab02) | |
+| [CW01 Architecture Teardown](classwork/cw01) | [Lab01 Cool Corridors](lab/lab01) | [Project](project) |
+| [CW02 HTML and CSS](classwork/cw02) | [Lab02 SQL and Spatial Queries](lab/lab02) | |
 | [CW03 SQL Joins](classwork/cw03) | [Lab03 HTML and CSS Portfolio](lab/lab03) | |
 | [CW04 Spatial Buffers](classwork/cw04) | [Lab04 JavaScript and GeoJSON](lab/lab04) | |
 | [CW05 DevTools Scavenger Hunt](classwork/cw05) | [Lab05 ArcGIS Maps SDK](lab/lab05) | |
