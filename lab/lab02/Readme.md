@@ -20,4 +20,5 @@ I would ask Mark to include clear technical and accessibility requirements in th
 
 ## AI Use
 
-I used OpenAI ChatGPT to help me understand and fix errors during the lab. For example, F12 DevTools showed a 404 error for 'favicon.ico'. ChatGPT helped me understand that the browser was looking for a favicon file that did not exist. I added '<link rel="icon" href="data:,">' to fix the error. I also used ChatGPT to help me understand the DevTools and Lighthouse results.
+I used OpenAI ChatGPT to help me understand and fix errors during the lab. For example, F12 DevTools showed a 404 error for 'favicon.ico'. ChatGPT helped me understand that the browser was looking for a favicon file that did not exist. I added '<link rel="icon" href="data:,">' to fix the error. 
+
