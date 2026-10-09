@@ -15,7 +15,7 @@ const HEAT_THRESHOLD = 105;
 document.querySelector("#go").addEventListener("click", function () {
 
     const site = document.querySelector("#sites").value;
-    const hours = document.querySelector("#hours").value;
+    const hours = Number(document.querySelector("#hours").value);
     const temp = Number(document.querySelector("#temp").value);
 
     const hoursOnHeatDay = hours + 1;
