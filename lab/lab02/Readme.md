@@ -6,13 +6,11 @@ I built a responsive Cool Corridors website with an index page and a map page. T
 
 ## 2. Phone test
 
-On 'index.html', my first console reading was 916/916, showing that the page was wider than the 390-pixel phone viewport. After fixing the responsive image and table, 'index.html' showed 390/390. I also tested 'map.html', which showed 390/390 at the same phone size.
+I tested index.html using a 390 × 844 phone screen. The first reading was 916/916 because the banner image was too wide. After fixing the image in CSS, the reading was 469/469 because the schedule table was still too wide. I added a scrollable container for the table, and the final reading was 390/390. I also tested map.html, which showed 390/390.
 
 ## 3. Screen reader test
 
-Lighthouse initially gave an Accessibility score of 96 and flagged insufficient color contrast in the navigation links. I changed the navigation link color from 'var(--sun)' to 'var(--paper). After the change, the Accessibility score increased to 100.
-
-## 4. Mark's doc
+Lighthouse initially gave an Accessibility score of 96 and flagged insufficient color contrast in the navigation links. I changed the navigation link color from 'var(--sun)' to 'var(--paper)'.. After the change, the Accessibility score increased to 100.
 
 ## 4. Mark's doc
 
