@@ -64,7 +64,7 @@ Answer: There are 14 cities: Buckeye, Chandler, El Mirage, Fountain Hills, Gilbe
 ## Question 4: What is the Average population of the cities that have at least one site.
 
 Answer: The average population of cities with at least one site is 235,913.18.
-I used AVG, JOIN, and GROUP BY without using WITH or SELECT DISTINCT.
+I used AVG, JOIN, and GROUP BY without using WITH or SELECT DISTINCT.(extra credit)
 
 ![Question 4 Result](<Images/What is the Average population of the cities that have at least one site.png>)
 
@@ -72,7 +72,7 @@ I used AVG, JOIN, and GROUP BY without using WITH or SELECT DISTINCT.
 
 ## Question 1: How many hydration stations are within 400 m of a light rail station?
 
-Answer: There are 14 streetcar stations, and all are located in Tempe.
+Answer: There are 9 hydration stations within 400 meters of a light rail station.
 
 ![Question 1 Result](<Images/How many hydration stations are within 400 m of a light rail station.png>)
 

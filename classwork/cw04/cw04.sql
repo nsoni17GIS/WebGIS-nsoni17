@@ -20,13 +20,13 @@ ORDER BY name;
 -- Question 4: How many sites are there in Tempe?
 SELECT COUNT(*)
 FROM cooling_centers
-where city='Tempe'
+where city='Tempe';
 
 --Exercise -2
-select * from rail_stations
-select * from cooling_centers
-select * from rail_lines
-select * from cities
+select * from rail_stations;
+select * from cooling_centers;
+select * from rail_lines;
+select * from cities;
 
 --Question 1:How many rail stations does each city have? Biggest count first 
 SELECT city, COUNT(*)
@@ -64,6 +64,7 @@ FROM cooling_centers c
 JOIN rail_stations s
 ON ST_DWithin(c.geom::geography, s.geom::geography, 400)
 WHERE c.kind = 'Hydration Station'
+AND s.service = 'Light Rail';
 
 --Question 2:How many streetcar stations are there, and in which cities?
 SELECT city, COUNT(*) AS stops
