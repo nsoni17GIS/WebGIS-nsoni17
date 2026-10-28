@@ -47,5 +47,5 @@ The HomeScope Tempe  dashboard will allow users to explore and compare census bl
 ## Team Repository
 https\://github.com/arjavrawal/webgis-final-project
 
-Note: To keep the project files well organized, a separate folder named Project Proposal has been created inside the project folder. This folder contains the Markdown proposal file and its supporting images, including the wireframe and architecture diagram.
+
 

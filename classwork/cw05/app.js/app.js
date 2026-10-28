@@ -27,9 +27,64 @@ map.on("moveend",()=>console.log("zoom",map.getZoom()));
 
 // Load the cooling center GeoJSON data from the data folder and display the locations on the Leaflet map.
 const sites = L.geoJSON(null);
+const cities=l.geoJSON(null,{
+    style: {color:"#555",weight:1,fillOpacity:0.15}
+});
 async function start() {
     const data = await (await fetch("data/coolingcenters.geojson")).json();
     sites.addData(data);
-    sites.addTo(map);
+    const citydata = await (await fetch("data/cities.geojson")).json();
+    cities.addData(citydata);
 }
 start();
+
+
+
+
+const CountControl = L.Control.extend({
+    onAdd: function() {
+        this.box = L.DomUtil.create("div", "count-box");
+        this.box.textContent = "...";
+        return this.box;
+    },
+
+    update: function(n) {
+        this.box.textContent = `${n} sites in view`;
+    }
+});
+const countControl = new CountControl({position: "bottomleft"}).addTo(map);
+
+function countinview() {
+    const bounds = map.getBounds();
+    let n = 0;
+
+    sites.eachLayer(l => {
+        if (bounds.contains(l.getLatLng())) {
+            n += 1;
+        }
+    });
+    countControl.update(n);
+}
+map.on("moveend", countinview);
+
+
+// Second basemap
+const usgs=L.tileLayer.wms(
+    "https://basemap.nationalmap.gov/arcgis/services/USGSImageryOnly/MapServer/WMSServer", {
+        layers: "0",
+        format: "image/png",
+        transparent: true,
+        attribution: "USGS"
+    });
+const baseMaps = {"OpenStreetMap": osm, "USGS Imagery": usgs};
+L.control.layers(baseMaps,null,{position:"topleft"}).addTo(map);
+
+
+const layers = {cities,centers:sites};
+for(const box of document.querySelectorAll("[data-layer]")){
+    box.addEventListener("change",()=>{
+        const layer = box.dataset.layer];
+        if(box.checked)layer.addto(map);
+         else map.removeLayer(layer);
+    });
+}
