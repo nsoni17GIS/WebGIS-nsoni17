@@ -66,6 +66,7 @@ for (const box of document.querySelectorAll("[data-layer]")) {
     box.addEventListener("change", () => {
         const layer = layers[box.dataset.layer];
         if (box.checked) layer.addTo(map); else map.removeLayer(layer);
+        countInView();
     });
 }
 async function start() {
@@ -100,16 +101,20 @@ const countControl = new CountControl({position: "bottomleft"}).addTo(map);
 function countInView() {
     const bounds = map.getBounds();
     let n = 0;
+    if (map.hasLayer(layers.centers)) {
     centers.eachLayer(l => {
         if (bounds.contains(l.getLatLng())) {
             n += 1;
         }
     });
+}
+if (map.hasLayer(layers.hydration)) {
     hydration.eachLayer(l => {
         if (bounds.contains(l.getLatLng())) {
             n += 1;
         }
     });
+}
     countControl.update(n);
 }
 map.on("moveend", countInView);
