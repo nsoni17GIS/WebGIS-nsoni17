@@ -90,10 +90,9 @@ main {
     right: 16px;
     z-index: 1000;
     min-width: 44px;
-    min-height: 44px;
+    min-height: 40px;
     padding: 10px 14px;
-    font-size: 18px;
-}
+    }
 
 #map {
     width: 100%;
@@ -133,4 +132,20 @@ footer {
     }
 }
 
-.count-box{background:white;padding : 6px 10px;}
+/* Style the site counter and population legend. */
+.count-box, .legend {
+    background: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Display colored squares next to the population ranges. */
+.legend i {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 6px;
+    vertical-align: -2px;
+    border: 1px solid #555;
+}
