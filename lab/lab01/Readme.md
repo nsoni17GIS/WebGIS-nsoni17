@@ -31,3 +31,7 @@ In this lab, I set up and tested the tools needed for GIS 598 WebGIS.
 **5. GeoServer Layer Preview**
 
 ![GeoServer Preview](geoserver-preview.png)
+
+### GitHub Repository Access
+
+![GitHub Repository Access](github-access.png)
